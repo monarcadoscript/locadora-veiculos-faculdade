@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login - Locadora de Veículos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <header class="top-bar">
+    <span class="top-bar-left">Universidade São Lucas Afya</span>
+  </header>
+
+  <main class="login-page">
+    <div class="login-box">
+      <h1 class="project-title">Sistema de Locadora de Veículos</h1>
+
+      <form id="login-form" class="login-form">
+        <div class="campo">
+          <label for="usuario">Usuário</label>
+          <input
+            type="text"
+            id="usuario"
+            name="usuario"
+            placeholder="Digite o usuário"
+            required
+          />
+        </div>
+
+        <div class="campo">
+          <label for="senha">Senha</label>
+          <input
+            type="password"
+            id="senha"
+            name="senha"
+            placeholder="Digite a senha"
+            required
+          />
+        </div>
+
+        <button type="submit" class="btn">Entrar</button>
+        <p id="login-erro" class="mensagem-erro"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="login-footer">
+    <span class="byline">by Victor Andrade</span>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

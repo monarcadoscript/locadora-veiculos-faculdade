@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Área do Funcionário - Locadora</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="page-container">
+      <div class="top-links">
+        <a href="index.html">&larr; Voltar para login</a>
+      </div>
+
+      <h1 class="secao-titulo">Área do funcionário</h1>
+      <p class="secao-subtitulo">
+        Login especial do funcionário (usuario: <strong>funcionario01</strong>, senha:
+        <strong>fn01</strong>). Aqui ele visualiza os clientes e seus históricos de contratos.
+      </p>
+
+      <div class="neon-box">
+        <h2 class="secao-titulo">Clientes cadastrados</h2>
+        <p class="secao-subtitulo">
+          Clique em um cartão de cliente para ver o histórico detalhado.
+        </p>
+        <div id="lista-clientes-func" class="cards-grid"></div>
+      </div>
+
+      <div class="neon-box">
+        <h2 class="secao-titulo">Histórico do cliente selecionado</h2>
+        <div id="lista-contratos-func" class="lista-historico"></div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
+

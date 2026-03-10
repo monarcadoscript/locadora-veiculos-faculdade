@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Reservar - Locadora de Veículos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="bg-overlay"></div>
+
+    <header class="topo">
+      <div class="logo-3d">
+        <span class="logo-main">Velocity</span>
+        <span class="logo-sub">Locadora de Veículos</span>
+      </div>
+
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="carros.html">Carros</a>
+        <a href="reserva.html">Reservar</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="secao">
+        <h2>Fazer reserva</h2>
+        <p class="subtitulo">
+          Os dados são salvos apenas neste navegador usando <strong>localStorage</strong>,
+          o suficiente para o trabalho da faculdade.
+        </p>
+
+        <div class="form-reserva">
+          <form id="form-reserva">
+            <div class="campo">
+              <label for="nome">Nome do cliente</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required />
+            </div>
+
+            <div class="campo">
+              <label for="email">E-mail</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="voce@exemplo.com"
+                required
+              />
+            </div>
+
+            <div class="campo">
+              <label for="carro">Carro desejado</label>
+              <select id="carro" name="carro" required></select>
+            </div>
+
+            <div class="campo">
+              <label for="diariasPagas">Diárias pagas</label>
+              <input
+                type="number"
+                id="diariasPagas"
+                name="diariasPagas"
+                min="1"
+                step="1"
+                value="1"
+                required
+              />
+            </div>
+
+            <div class="campo">
+              <label for="diariasUsadas">Diárias já utilizadas</label>
+              <input
+                type="number"
+                id="diariasUsadas"
+                name="diariasUsadas"
+                min="0"
+                step="1"
+                value="0"
+                required
+              />
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-principal">Salvar reserva</button>
+              <div id="msg-sucesso" class="mensagem-sucesso"></div>
+              <div id="msg-erro" class="mensagem-erro"></div>
+            </div>
+          </form>
+
+          <div>
+            <h2>Reservas salvas</h2>
+            <p class="subtitulo">
+              Nesta seção aparecem todas as reservas já cadastradas neste navegador.
+            </p>
+            <div id="lista-reservas" class="grid-cards"></div>
+            <p id="sem-reservas" class="info-vazia">
+              Nenhuma reserva cadastrada ainda.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <span>Trabalho acadêmico - Locadora de Veículos</span>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
+
